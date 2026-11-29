@@ -1,0 +1,18 @@
+{
+  "competition_name": "Bid2Build Hackathon",
+  "submission_deadline": null,
+  "late_submission_policy": "flag",
+  "plagiarism_threshold": null,
+  "url_safety_mode": "localhost_only",
+  "topic_configs_dir": "topic_configs",
+  "resource_thresholds": {
+    "max_ram_percent": 85.0,
+    "min_available_ram_mb": 2048.0,
+    "max_cpu_percent": 90.0,
+    "max_gpu_util_percent": 92.0,
+    "min_free_vram_mb": 350.0,
+    "min_free_disk_gb": 2.0,
+    "poll_interval_s": 2.0,
+    "max_wait_s": 60.0
+  }
+}

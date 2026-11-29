@@ -1,0 +1,61 @@
+{
+  "topic": "Campus Events & Registration Portal",
+  "total_features": 5,
+  "features": [
+    {
+      "id": "event_listings",
+      "name": "Browse Upcoming Events",
+      "tests": [
+        {
+          "name": "Event listings container is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='event-listings']"
+        }
+      ]
+    },
+    {
+      "id": "event_search",
+      "name": "Search and Filter Events",
+      "tests": [
+        {
+          "name": "Event search input is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='event-search']"
+        }
+      ]
+    },
+    {
+      "id": "create_event",
+      "name": "Create or Submit Event",
+      "tests": [
+        {
+          "name": "Create event form is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='create-event-form']"
+        }
+      ]
+    },
+    {
+      "id": "event_registration",
+      "name": "Register / RSVP for Event",
+      "tests": [
+        {
+          "name": "Registration button or form is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='register-btn']"
+        }
+      ]
+    },
+    {
+      "id": "event_details",
+      "name": "View Event Details",
+      "tests": [
+        {
+          "name": "Event details panel is visible",
+          "action": "expect_visible",
+          "selector": "[data-testid='event-details']"
+        }
+      ]
+    }
+  ]
+}
